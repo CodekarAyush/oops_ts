@@ -1,0 +1,29 @@
+{
+  "name": "ts_oops",
+  "version": "1.0.0",
+  "description": "",
+  "main": "src/index.js",
+   "scripts": {
+    "build": "tsc",
+    "watch": "tsc --watch",
+    "serve": "nodemon dist/index.js",
+    "dev": "concurrently \"npm run watch\" \"npm run serve\""
+  },
+  "repository": {
+    "type": "git"  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/CodekarAyush/oops_ts/issues"
+  },
+  "homepage": "https://github.com/CodekarAyush/oops_ts#readme",
+  "devDependencies": {
+    "@types/node": "^26.1.1",
+    "concurrently": "^10.0.3",
+    "nodemon": "^3.1.14",
+    "tsx": "^4.23.0",
+    "typescript": "^7.0.2"
+  }
+}
