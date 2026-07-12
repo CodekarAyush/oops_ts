@@ -249,3 +249,12 @@ Updated Output
 - `tsc --watch` continuously compiles your code.
 - Nodemon automatically restarts the application whenever the compiled JavaScript changes.
 - `npm run dev` provides a complete development environment by running the compiler and the server simultaneously.
+
+## functions 
+
+- void : a function do not return anything 
+- never : a function will not end normally 
+- ? : use to make a function parameter optional 
+
+
+## oops 

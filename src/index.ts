@@ -1,14 +1,19 @@
+enum Status{
+    SUCCESS = 200,
+    ERROR = 500
+}
+
 interface EmailResp{
     message:string;
-    status:number;
+    status:Status;
     success:boolean;
 
 }
 
-const sendEmail = (email:string):EmailResp=>{
+const sendEmail = (email:string , name?:string):EmailResp=>{
 return {
     message:`Email sent to ${email}`,
-    status:200,
+    status:Status.SUCCESS,
     success:true
 }
 }
@@ -16,3 +21,7 @@ return {
 const res= sendEmail("ayush@gmail.com")
  console.log(res);
  
+
+const calcSum = (a:number, b:number , operation:(x:number, y:number)=>number)=>{
+    return operation(a, b);
+}
