@@ -258,3 +258,7 @@ Updated Output
 
 
 ## oops 
+- class excution makes the constructor executed first 
+to create a variable in a class . u can use .... public var1 :name . its important to make it public for sometime. 
+
+- but their is a problem we can change the value by accessing directly in a class and chage the value. which is a problem . 

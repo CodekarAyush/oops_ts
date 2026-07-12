@@ -1,3 +1,4 @@
+/*
 enum Status{
     SUCCESS = 200,
     ERROR = 500
@@ -25,3 +26,20 @@ const res= sendEmail("ayush@gmail.com")
 const calcSum = (a:number, b:number , operation:(x:number, y:number)=>number)=>{
     return operation(a, b);
 }
+
+*/
+
+
+
+class BottleMaker {
+    constructor(public name:string,public  size:number){
+        this.name = name;
+        this.size = size;
+    }
+}
+
+const b1 = new BottleMaker("CocaCola", 500);
+
+// we can access the class and change its property 
+
+b1.name= "Pepsi";
