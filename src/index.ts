@@ -38,6 +38,7 @@ class BottleMaker {
     }
 }
 
+
 const b1 = new BottleMaker("CocaCola", 500);
 
 // we can access the class and change its property 

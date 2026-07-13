@@ -262,3 +262,12 @@ Updated Output
 to create a variable in a class . u can use .... public var1 :name . its important to make it public for sometime. 
 
 - but their is a problem we can change the value by accessing directly in a class and chage the value. which is a problem . 
+
+
+## this keyword
+
+- the variable (property) or functions (method) inside a class can only be access by using this keyword , this is having the refrence of current object 
+
+
+## Access modifiers 
+- there is a keyword 'private' we will make any variable private and can only be accessible inside the class . but typescript only gives u error , still it will change . 
